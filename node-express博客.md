@@ -1,3 +1,5 @@
+([原文地址](https: github.com nswbmw N blog wiki 第1章 一个简单的博客))
+
 ## 学习环境 ##
 
 **Node.js** ： 0.10.32
