@@ -1,7 +1,7 @@
 ###2016/07/25:
 
-- create-react-app: facebook³öµÄ¿ìËÙ´î½¨reactÏîÄ¿µÄ¿ª·¢¿ò¼Ü
+- create-react-app: facebookå‡ºçš„å¿«é€Ÿæ­å»ºreacté¡¹ç›®çš„å¼€å‘æ¡†æ¶
 	
 - firekylin: https://github.com/75team/firekylin
 	
-	FireKylin ÊÇ»ùÓÚ¹úÄÚÏÈ½øµÄNode.js¿ò¼ÜThinkJS 2.0¿ª·¢µÄÍ¨ÓÃ²©¿ÍÏµÍ³¡£
+FireKylin æ˜¯åŸºäºå›½å†…å…ˆè¿›çš„Node.jsæ¡†æ¶ThinkJS 2.0å¼€å‘çš„é€šç”¨åšå®¢ç³»ç»Ÿã€‚
